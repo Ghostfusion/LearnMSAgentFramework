@@ -1,5 +1,7 @@
 # Microsoft Agent Framework — Four-Week Interactive Field Manual
 
+**Live site:** <https://ghostfusion.github.io/LearnMSAgentFramework/>
+
 A source-backed, browser-based tutorial for learning Microsoft Agent Framework and the technologies around it: agents, tools, sessions, MCP, RAG, the Agent Harness, evaluations, workflows, multi-agent orchestration, Foundry Hosted Agents, A2A, AG-UI, OpenTelemetry, and production engineering.
 
 Research snapshot: **31 December 2026**. Built against Agent Framework 1.0 (GA April 2026), current Microsoft Learn documentation, official GitHub samples, and the MCP, A2A, and AG-UI specifications.
