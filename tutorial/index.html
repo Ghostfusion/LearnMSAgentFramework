@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A four-week interactive, source-backed tutorial on Microsoft Agent Framework, workflows, MCP, A2A, AG-UI, Microsoft Foundry, and production agent engineering.">
+  <title>Microsoft Agent Framework — Four-Week Field Manual</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Course navigation">
+      <div class="sidebar-head">
+        <a class="brand" href="#/home" aria-label="Course home">
+          <span class="brand-mark" aria-hidden="true">AF</span>
+          <span class="brand-copy">
+            <span class="brand-kicker">Field manual</span>
+            <span class="brand-title">Agent Framework</span>
+          </span>
+        </a>
+        <button class="icon-btn sidebar-close" id="sidebarClose" aria-label="Close navigation">×</button>
+      </div>
+      <div id="sidebarNav" class="sidebar-nav"></div>
+      <div class="sidebar-foot">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>Research snapshot<br><strong>31 Dec 2026</strong></span>
+      </div>
+    </aside>
+
+    <div class="sidebar-scrim" id="sidebarScrim" hidden></div>
+
+    <div class="main-shell">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="topbar-title" id="topbarTitle">Overview</div>
+        <div class="topbar-progress" aria-label="Course progress">
+          <span class="topbar-progress-label" id="topbarProgressLabel">0%</span>
+          <span class="topbar-progress-track"><span class="topbar-progress-fill" id="topbarProgressFill"></span></span>
+        </div>
+      </header>
+
+      <main id="app" class="main-content" tabindex="-1"></main>
+
+      <footer class="site-footer">
+        <div>
+          <strong>Microsoft Agent Framework Field Manual</strong>
+          <p>Independent, source-backed learning material. Official documentation and specifications are linked throughout. Product names and APIs belong to their respective owners.</p>
+        </div>
+        <div class="footer-meta">
+          <span>Research snapshot: 31 December 2026</span>
+          <span>Python-first · .NET notes · offline-friendly</span>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="weeks/week1.js"></script>
+  <script src="weeks/week2.js"></script>
+  <script src="weeks/week3.js"></script>
+  <script src="weeks/week4.js"></script>
+  <script src="exam.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
