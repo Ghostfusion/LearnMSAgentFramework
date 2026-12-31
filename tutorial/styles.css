@@ -196,6 +196,12 @@ button, input, select { font: inherit; }
   color: #a6f0b8;
 }
 .nav-link.active .nav-check { color: #fff; }
+.nav-link .nav-ext {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  opacity: 0.62;
+}
 
 .week-group {
   margin: 4px 0 10px;
@@ -354,6 +360,14 @@ button, input, select { font: inherit; }
   color: var(--muted);
 }
 .site-footer p { margin: 5px 0 0; max-width: 640px; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 10px; }
+.footer-links a {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-decoration: none;
+  border-bottom: 1px solid var(--line-strong);
+}
+.footer-links a:hover { color: var(--accent); border-color: var(--accent); }
 .footer-meta { display: flex; flex-direction: column; gap: 4px; font-family: var(--font-mono); font-size: 11px; }
 
 /* ---------- Shared typography / controls ---------- */

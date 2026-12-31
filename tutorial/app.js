@@ -187,6 +187,10 @@
     html += `<a class="nav-link ${route.page === "exam" ? "active" : ""}" href="#/exam"><span class="nav-index">E</span> Final exam ${state.exam.submitted ? `<span class="nav-check">${state.exam.score}/${FINAL_EXAM.questions.length}</span>` : ""}</a>`;
     html += `<a class="nav-link ${route.page === "sources" ? "active" : ""}" href="#/sources"><span class="nav-index">S</span> Source library</a>`;
 
+    html += `<div class="nav-section-label">Project</div>`;
+    html += `<a class="nav-link" href="https://github.com/Ghostfusion/LearnMSAgentFramework" target="_blank" rel="noopener noreferrer"><span class="nav-index">G</span> GitHub repository <span class="nav-ext">↗</span></a>`;
+    html += `<a class="nav-link" href="https://github.com/Ghostfusion/LearnMSAgentFramework/tree/main/companion" target="_blank" rel="noopener noreferrer"><span class="nav-index">P</span> Python companion <span class="nav-ext">↗</span></a>`;
+
     sidebarNav.innerHTML = html;
   }
 
@@ -288,6 +292,7 @@
           <div class="hero-actions">
             <a class="btn btn-primary" href="#/lesson/${continueId}">${ctaLabel} <span aria-hidden="true">→</span></a>
             <a class="btn" href="#/labs/agent-loop">Try an interactive lab</a>
+            <a class="btn btn-ghost" href="https://github.com/Ghostfusion/LearnMSAgentFramework/tree/main/companion" target="_blank" rel="noopener noreferrer">Python companion <span aria-hidden="true">↗</span></a>
           </div>
           <div class="hero-stamp">
             <span class="stamp">Research-backed</span>
