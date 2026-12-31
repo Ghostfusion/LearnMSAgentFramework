@@ -3,6 +3,7 @@
 venv/
 __pycache__/
 *.py[cod]
+*.egg-info/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
@@ -20,3 +21,6 @@ Thumbs.db
 checkpoints/
 agent-file-memory/
 tutorial/checkpoints/
+.maf-course-state/
+companion/.maf-course-state/
+companion/.ci-state/

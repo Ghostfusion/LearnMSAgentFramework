@@ -16,6 +16,45 @@ Then open <http://127.0.0.1:8765/>.
 
 Opening `tutorial/index.html` directly also works, though a local server gives the most reliable clipboard behavior.
 
+## Companion Python project
+
+The [`companion/`](companion/) directory is a runnable Python project that follows the tutorial week by week.
+
+- **Offline labs** need no cloud account and no third-party packages: deterministic agent, RAG, workflow, and capstone labs with 25 tests.
+- **Live track** uses the real Agent Framework Python packages against Microsoft Foundry, installed through the optional `live` extra.
+- **GitHub Actions** runs the companion tests on every push and pull request touching `companion/`.
+
+```bash
+cd companion
+uv sync
+uv run maf-course doctor
+uv run maf-course list
+uv run maf-course run 1 --approve
+```
+
+Weekly map:
+
+| Week | Command | Module |
+| --- | --- | --- |
+| 1 — agents, tools, sessions, approvals | `maf-course run 1` | `companion/src/maf_course/week1_agent.py` |
+| 2 — RAG, MCP-shaped tools, evaluation | `maf-course run 2` | `companion/src/maf_course/week2_grounding.py` |
+| 3 — workflows, checkpoints, approval resume | `maf-course run 3` | `companion/src/maf_course/week3_workflow.py` |
+| 4 — support copilot capstone | `maf-course run 4` | `companion/src/maf_course/week4_capstone.py` |
+
+Optional live examples:
+
+```bash
+cd companion
+cp .env.example .env   # set FOUNDRY_PROJECT_ENDPOINT and FOUNDRY_MODEL
+az login
+uv sync --extra live
+uv run maf-course live hello
+uv run maf-course live harness
+uv run maf-course live workflow
+```
+
+See [`companion/README.md`](companion/README.md) for the full guide, test instructions, and the offline-vs-live distinction.
+
 ## What is inside
 
 | Path | Purpose |
@@ -29,6 +68,8 @@ Opening `tutorial/index.html` directly also works, though a local server gives t
 | `tutorial/weeks/week4.js` | Hosting, protocols, production engineering, ecosystem/migration, capstone |
 | `tutorial/exam.js` | 15-question final exam |
 | `tutorial/app.js` | Router, lesson renderer, progress state, interactive labs, quiz/exam logic |
+| `companion/` | Standalone Python companion project with offline labs, optional live Agent Framework examples, and tests |
+| `.github/workflows/companion-tests.yml` | CI for the companion project |
 
 ## Interactive features
 

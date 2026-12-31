@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maf-course-companion"
+version = "0.1.0"
+description = "Runnable companion labs for the Microsoft Agent Framework Four-Week Field Manual"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+license = { text = "MIT" }
+authors = [{ name = "Ghostfusion" }]
+dependencies = []
+
+[project.optional-dependencies]
+live = [
+  "agent-framework>=1.0",
+  "azure-identity>=1.19",
+  "python-dotenv>=1.0",
+]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+maf-course = "maf_course.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.uv]
+# The agent-framework metapackage pulls optional integrations that currently
+# include prerelease dependencies. Offline installs do not need the extra.
+prerelease = "allow"
